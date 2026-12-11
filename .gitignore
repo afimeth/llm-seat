@@ -1,0 +1,10 @@
+# CODE ONLY allowlist: never profiles, browser data, cookies, caches, captures
+*
+!.gitignore
+!.env.example
+!*.py
+!*.sh
+!*.md
+captures/
+profile*/
+__pycache__/
